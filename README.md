@@ -1,2 +1,40 @@
 # CSC2400_Skyrim_inventory_optimizer
-3 different algorithmic approaches to solving inventory optimization on a data set from Skyrims wiki.
+we are creating 3 algorithm's to solve a bounded knapsack issue using data from Skyrim. we are taking in the items name, weight, damage/armor/level, its equipment type (one handed weapon), and the number of copies of items. Our output will be a list of items with the highest possible overall value calculated. 
+
+Andrew Bakely Github repository, Genetic Algorithm.
+Erick Ortiz Brute Force
+Connor McCooey Dynamic program
+
+Brute Force How does it systematically explore possible solutions
+
+Genetic Algorithm The candidate solution is represented as an individual with genes which carry the values for weight and value. After initialization each individual gets filled with random items then the repair and fill function is called and fixes any individuals that break loadout rules and replaces the bad items with new useable ones. Evolution is done once per generation selecting the top 5% solutions that have the greatest value get passed on to the next generation. Then, a tournament is ran picking 3 random individuals and returning the highest value one this is done twice for both parents. Next, crossover is achieved using uniform crossover both parents have a 50/50 chance of passing on their genes. Each gene has a 2% chance of mutating meaning the amount of that item would be increased. Finally, replace with the new population and track the best performing ones then repeat. 
+
+Dynamic Program What algorithm did you choose, and how does it work on your problem
+
+Building and running
+
+example input                                                                                   example output
+name,weight,value,category,max_copies                                              
+Iron Dagger,2.0,4,one_handed,1                                                      1 x Glass Sword (one_handed, w=14.0, v=12.0)
+Iron Sword,9.0,7,one_handed,1                                                       1 x Steel Armor Set (armor_set, w=52.0, v=72.0)
+Steel Sword,10.0,8,one_handed,1                                                     1 x Iron Shield (shield, w=12.0, v=20.0)
+Elven Sword,13.0,11,one_handed,1                                                    5 x Potion of Minor Healing (potion, w=0.5, v=1.0)
+Glass Sword,14.0,12,one_handed,1                                                    5 x Potion of Plentiful Healing (potion, w=0.5, v=16.0)
+Orcish War Axe,13.0,10,one_handed,1                                                 5 x Potion of Ultimate Healing (potion, w=0.5, v=40.0)
+Iron Mace,13.0,9,one_handed,1
+Steel Greatsword,17.0,17,two_handed,1
+Iron Armor Set,46.0,61,armor_set,1
+Leather Armor Set,12.0,52,armor_set,1
+Steel Armor Set,52.0,72,armor_set,1
+Iron Shield,12.0,20,shield,1
+Potion of Minor Healing,0.5,1,potion,5
+Potion of Plentiful Healing,0.5,16,potion,5
+Potion of Ultimate Healing,0.5,40,potion,5
+
+
+expearimental results
+Dynamic Program had the fastest runtime compared to all others while still achieving the optimal result every time. Genetic was overall slower, but during testing seemed to get the correct loadout every time. Brute force quickly grew in time complexity and after dataset 227 was no longer able to give us a result. 
+
+Generative Ai statement
+Genetic Algorithm was created and assisted using Claude sonnet V5.5 helped create the majority of the code.
+Claude Sonnet v5.5 was also used in the creation of our time graph. 
