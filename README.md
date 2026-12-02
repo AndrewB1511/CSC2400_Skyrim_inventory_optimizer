@@ -13,14 +13,14 @@ Dynamic Program What algorithm did you choose, and how does it work on your prob
 
 Building and running
 
-example input                                                                                   example output
+example input                                                                                   
 name,weight,value,category,max_copies                                              
-Iron Dagger,2.0,4,one_handed,1                                                      1 x Glass Sword (one_handed, w=14.0, v=12.0)
-Iron Sword,9.0,7,one_handed,1                                                       1 x Steel Armor Set (armor_set, w=52.0, v=72.0)
-Steel Sword,10.0,8,one_handed,1                                                     1 x Iron Shield (shield, w=12.0, v=20.0)
-Elven Sword,13.0,11,one_handed,1                                                    5 x Potion of Minor Healing (potion, w=0.5, v=1.0)
-Glass Sword,14.0,12,one_handed,1                                                    5 x Potion of Plentiful Healing (potion, w=0.5, v=16.0)
-Orcish War Axe,13.0,10,one_handed,1                                                 5 x Potion of Ultimate Healing (potion, w=0.5, v=40.0)
+Iron Dagger,2.0,4,one_handed,1                                                      
+Iron Sword,9.0,7,one_handed,1                                                       
+Steel Sword,10.0,8,one_handed,1                                                     
+Elven Sword,13.0,11,one_handed,1                                                    
+Glass Sword,14.0,12,one_handed,1                                                    
+Orcish War Axe,13.0,10,one_handed,1                                                
 Iron Mace,13.0,9,one_handed,1
 Steel Greatsword,17.0,17,two_handed,1
 Iron Armor Set,46.0,61,armor_set,1
@@ -31,9 +31,45 @@ Potion of Minor Healing,0.5,1,potion,5
 Potion of Plentiful Healing,0.5,16,potion,5
 Potion of Ultimate Healing,0.5,40,potion,5
 
+example output
+1 x Glass Sword (one_handed, w=14.0, v=12.0)
+1 x Steel Armor Set (armor_set, w=52.0, v=72.0)
+1 x Iron Shield (shield, w=12.0, v=20.0)
+5 x Potion of Minor Healing (potion, w=0.5, v=1.0)
+5 x Potion of Plentiful Healing (potion, w=0.5, v=16.0)
+5 x Potion of Ultimate Healing (potion, w=0.5, v=40.0)
 
+ 
 expearimental results
 Dynamic Program had the fastest runtime compared to all others while still achieving the optimal result every time. Genetic was overall slower, but during testing seemed to get the correct loadout every time. Brute force quickly grew in time complexity and after dataset 227 was no longer able to give us a result. 
+
+GA
+data 310 average time 3.2578
+data 234 average time 2.4396
+data 227 average time 2.385
+data 150 average time 1.5859
+data 100 average time 1.0824
+data 85 average time .9316
+data 60 average time .6761
+
+Dynamic 
+
+data 310 average time 1.568
+data 234 average time .974
+data 227 average time .9484
+data 150 average time .4426
+data 100 average time .2049
+
+Brute Force
+data 227 average time 1.5246
+data 150 average time .4545
+data 100 average time .1663
+data 85 average time .1022
+data 60 average time .039
+data 45 average time .019
+data 30 average time .007
+data 15 average time .001
+
 
 Generative Ai statement
 Genetic Algorithm was created and assisted using Claude sonnet V5.5 helped create the majority of the code.
