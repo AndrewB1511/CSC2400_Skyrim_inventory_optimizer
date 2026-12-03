@@ -1,0 +1,91 @@
+brute force with data set 227 
+output
+
+Best attack and defense inventory found:
+1 x Mace of Molag Bal
+1 x Daedric Armor Set
+1 x Daedric Shield
+5 x Potion of Minor Healing
+5 x Potion of Plentiful Healing
+5 x Potion of Ultimate Healing
+
+Total weight: 121.5 / 150
+Weapon attack damage: 16
+Armor and shield defense rating: 144
+Attack and defense total: 445
+Healing potions selected: 15
+Valid combinations checked: 14462712
+Execution time: 1644.278 ms
+
+Genetic with data set 310 
+output
+
+Capacity: 150 | population: 200 | generations: 500 | mutation: 0.02 | seed: 2449215706
+
+Gen     1  best value: 1001  weight: 123.5
+Gen    50  best value: 1016  weight: 140.5
+Gen   100  best value: 1016  weight: 140.5
+Gen   150  best value: 1016  weight: 140.5
+Gen   200  best value: 1016  weight: 140.5
+Gen   250  best value: 1016  weight: 140.5
+Gen   300  best value: 1016  weight: 140.5
+Gen   350  best value: 1016  weight: 140.5
+Gen   400  best value: 1016  weight: 140.5
+Gen   450  best value: 1016  weight: 140.5
+Gen   500  best value: 1016  weight: 140.5
+
+=== Best solution ===
+Total value : 1016.0
+Total weight: 140.5 / 150.0
+
+Items chosen:
+  1 x Daedric Armor Set (armor_set, w=81.0, v=108.0)
+  1 x Daedric Shield (shield, w=15.0, v=36.0)
+  1 x Dragonbone Mace (one_handed, w=22.0, v=17.0)
+  5 x Potion of Minor Healing (potion, w=0.5, v=1.0)
+  5 x Potion of Plentiful Healing (potion, w=0.5, v=16.0)
+  5 x Potion of Ultimate Healing (potion, w=0.5, v=40.0)
+  5 x Potion of Minor Stamina (potion, w=0.5, v=1.0)
+  5 x Potion of Plentiful Stamina (potion, w=0.5, v=16.0)
+  5 x Potion of Ultimate Stamina (potion, w=0.5, v=40.0)
+  5 x Potion of Minor Magicka (potion, w=0.5, v=1.0)
+  5 x Potion of Plentiful Magicka (potion, w=0.5, v=16.0)
+  5 x Potion of Ultimate Magicka (potion, w=0.5, v=40.0)
+
+Runtime: 0.833 seconds (832.927 ms)
+
+dynamic with data set 310 
+output
+
+SKYRIM DYNAMIC PROGRAMMING RESULTS
+Dataset: data_310.txt
+Item types: 309
+Weight capacity: 150.000
+DP groups: 11
+Selection options: 11759
+Scoring: 1*damage + 1*armor rating + 1*healing
+
+Selected inventory:
+  1 x Daedric Armor Set [armor_set]  weight=81.000  armor_rating=108
+  1 x Daedric Shield [shield]  weight=15.000  armor_rating=36
+  1 x Dragonbone Mace [one_handed]  weight=22.000  damage=17
+  5 x Potion of Minor Healing [potion]  weight=2.500  healing=5
+  5 x Potion of Plentiful Healing [potion]  weight=2.500  healing=80
+  5 x Potion of Ultimate Healing [potion]  weight=2.500  healing=200
+  5 x Potion of Minor Stamina [potion]  weight=2.500  healing=5
+  5 x Potion of Plentiful Stamina [potion]  weight=2.500  healing=80
+  5 x Potion of Ultimate Stamina [potion]  weight=2.500  healing=200
+  5 x Potion of Minor Magicka [potion]  weight=2.500  healing=5
+  5 x Potion of Plentiful Magicka [potion]  weight=2.500  healing=80
+  5 x Potion of Ultimate Magicka [potion]  weight=2.500  healing=200
+
+TOTAL WEIGHT: 140.500 / 150.000
+REMAINING CAPACITY: 9.500
+TOTAL WEAPON DAMAGE: 17
+TOTAL ARMOR RATING: 144
+TOTAL HEALING: 855
+TOTAL COMBAT SCORE: 1016
+Average optimization time (100 runs): 1.521 ms
+Total optimization time (100 runs): 152.107 ms
+Restrictions validation: PASS
+
