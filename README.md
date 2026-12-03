@@ -14,6 +14,24 @@ The algorithm starts by dividing the available items into five groups: hand equi
 
 Building and running
 
+brute force 
+compile command
+g++ -O2 -std=c++17 -o Bruteforce Bruteforce.cpp
+run command 
+./Bruteforce.exe 
+
+genetic algorithm
+compile command
+g++ -02 -std=c++17 -o genetic_algorithm genetic_algorithm.cpp
+run command 
+./genetic_algorithm \Data\data_227.txt(or your file here)
+
+dynamic program
+compile command 
+g++ -std=c++17 -O2 -Wall -Wextra main.cpp item.cpp dynamic.cpp -o skyrim_dp.exe
+run command
+skyrim_dp.exe data_227.txt(or your file here) 150 100
+
 example input                                                                                   
 name,weight,value,category,max_copies                                              
 Iron Dagger,2.0,4,one_handed,1                                                      
