@@ -5,7 +5,8 @@ Andrew Bakely Github repository, Genetic Algorithm.
 Erick Ortiz Brute Force
 Connor McCooey Dynamic program
 
-Brute Force How does it systematically explore possible solutions
+Brute Force How does it systematically explore possible solution
+Our Brute force algorithm uses recursion to systematically explore every valid inventory combination. The program starts by reading the items from a text file and storing then in a vector. The recursive function foes through each item and considers how many copies can be selected. Equipment can only be selected once, while potions can have up to five copes of each type. The program keeps track of the current inventory weight, total value, and which equipment has already been selected. It also makes sure the inventory follows our restrictions, such as only one weapon, one complete armor set, and an optional shield with a one-handed weapon. Once a valid inventory combination is completed, the program compares its total value with the best result found so far. If the new combination is better, it saves that inventory. This process continues until all valid combinations have been checked, guaranteeing the optimal solution under our restrictions. However, as the number of items increases, the execution time also increases because more combinations must be examined. 
 
 Genetic Algorithm The candidate solution is represented as an individual with genes which carry the values for weight and value. After initialization each individual gets filled with random items then the repair and fill function is called and fixes any individuals that break loadout rules and replaces the bad items with new useable ones. Evolution is done once per generation selecting the top 5% solutions that have the greatest value get passed on to the next generation. Then, a tournament is ran picking 3 random individuals and returning the highest value one this is done twice for both parents. Next, crossover is achieved using uniform crossover both parents have a 50/50 chance of passing on their genes. Each gene has a 2% chance of mutating meaning the amount of that item would be increased. Finally, replace with the new population and track the best performing ones then repeat. 
 
@@ -93,3 +94,5 @@ data 15 average time .001
 Generative Ai statement
 Genetic Algorithm was created and assisted using Claude sonnet V5.5 helped create the majority of the code.
 Claude Sonnet v5.5 was also used in the creation of our time graph. 
+OpenAI 
+ChatGPT (GPT-6) was used to assist with the creation of organizing Skyrim information into text files using our required format and inventory restrictions. 
